@@ -1,0 +1,105 @@
+.dm-container {
+    display: flex;
+    height: 80vh;
+    margin: 40px auto;
+    max-width: 900px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    overflow: hidden;
+}
+.dm-sidebar {
+    width: 220px;
+    background: #f7fafc;
+    border-right: 1px solid #e5e7eb;
+    padding: 24px 0 0 0;
+}
+.dm-sidebar h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+    text-align: center;
+}
+.dm-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.dm-sidebar li {
+    padding: 12px 24px;
+    cursor: pointer;
+    border-radius: 6px;
+    margin-bottom: 6px;
+    transition: background 0.2s;
+}
+.dm-sidebar li.active, .dm-sidebar li:hover {
+    background: #e0e7ff;
+    color: #3730a3;
+}
+.dm-chat {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.dm-chat-header {
+    padding: 18px 24px;
+    border-bottom: 1px solid #e5e7eb;
+    font-weight: 600;
+    font-size: 1.1rem;
+    background: #f3f4f6;
+}
+.dm-chat-messages {
+    flex: 1;
+    padding: 24px;
+    overflow-y: auto;
+    background: #f9fafb;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.dm-message {
+    max-width: 60%;
+    padding: 10px 16px;
+    border-radius: 18px;
+    font-size: 1rem;
+    line-height: 1.4;
+    word-break: break-word;
+}
+.dm-message-sent {
+    align-self: flex-end;
+    background: #6366f1;
+    color: #fff;
+}
+.dm-message-received {
+    align-self: flex-start;
+    background: #e0e7ff;
+    color: #3730a3;
+}
+.dm-chat-input {
+    display: flex;
+    border-top: 1px solid #e5e7eb;
+    padding: 16px 24px;
+    background: #fff;
+}
+.dm-chat-input input {
+    flex: 1;
+    border: 1px solid #d1d5db;
+    border-radius: 20px;
+    padding: 10px 16px;
+    font-size: 1rem;
+    outline: none;
+    margin-right: 12px;
+}
+.dm-chat-input button {
+    background: #6366f1;
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

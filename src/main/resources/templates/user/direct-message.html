@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" th:replace="~{base :: parent(~{::content},~{::title},~{::script})}">
+<head>
+    <title th:fragment="title">Direct Message</title>
+</head>
+<body>
+<th:block th:fragment="content">
+    <div class="flex justify-center items-center">
+        <!-- Sidebar -->
+        <div th:replace="~{user/sidebar :: sidebar}"></div>
+        <!-- Main Chat Area -->
+        <div class="flex-1 flex flex-col items-center justify-center min-h-[80vh] bg-gray-100 p-6">
+            <div class="mt-10 w-full max-w-4xl h-[600px] bg-white dark:bg-gray-800 rounded-lg shadow-lg flex">
+                <!-- Contacts List -->
+                <div class="w-1/3 border-r border-gray-200 dark:border-gray-700 p-4">
+                    <h2 class="text-lg font-semibold mb-4">Contacts</h2>
+                    <ul>
+                        <li class="mb-2 p-2 rounded cursor-pointer bg-indigo-100 text-indigo-700 font-medium">John Doe</li>
+                        <li class="mb-2 p-2 rounded cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700">Jane Smith</li>
+                        <li class="mb-2 p-2 rounded cursor-pointer hover:bg-gray-100 dark:hover:bg-gray-700">Support</li>
+                    </ul>
+                </div>
+                <!-- Chat Window -->
+                <div class="flex-1 flex flex-col">
+                    <div class="border-b border-gray-200 dark:border-gray-700 p-4 font-semibold bg-gray-50 dark:bg-gray-700">
+                        John Doe
+                    </div>
+                    <div class="flex-1 p-4 overflow-y-auto bg-gray-50 dark:bg-gray-900 flex flex-col gap-3">
+                        <div class="self-end bg-indigo-600 text-white rounded-2xl px-4 py-2 max-w-xs">Hello, how are you?</div>
+                        <div class="self-start bg-indigo-100 text-indigo-800 rounded-2xl px-4 py-2 max-w-xs">I'm good, thanks! How about you?</div>
+                    </div>
+                    <form class="flex items-center border-t border-gray-200 dark:border-gray-700 p-4 bg-white dark:bg-gray-800">
+                        <input type="text" class="flex-1 rounded-full border border-gray-300 dark:border-gray-600 px-4 py-2 mr-3 focus:outline-none" placeholder="Type your message..." />
+                        <button type="submit" class="bg-indigo-600 text-white rounded-full w-10 h-10 flex items-center justify-center">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</th:block>
+<th:block th:fragment="script">
+    <!-- Add page-specific JS here if needed -->
+</th:block>
+</body>
+</html>
